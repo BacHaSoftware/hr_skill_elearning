@@ -2,11 +2,13 @@
 <odoo>
     <t t-inherit="hr_skills.ResumeListRenderer.RecordRow" t-inherit-mode="extension">
         <xpath expr="//h4[hasclass('o_resume_line_title')]" position="after">
-            <span t-if="data.course_url &amp;&amp; data.completed"
-                class="fa fa-check-circle text-success ms-2"
+            <i t-if="data.course_url &amp;&amp; data.completed"
+                class="oi oi-fw text-success ms-2"
+                data-icon="check_circle"
                 title="Completed"/>
-            <span t-if="data.course_url &amp;&amp; !data.completed"
-                class="fa fa-circle-o text-muted ms-2"
+            <i t-if="data.course_url &amp;&amp; !data.completed"
+                class="oi oi-fw text-muted ms-2"
+                data-icon="radio_button_unchecked"
                 title="In Progress"/>
         </xpath>
     </t>
