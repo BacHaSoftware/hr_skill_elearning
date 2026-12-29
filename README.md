@@ -53,9 +53,9 @@
 🌟 <code>Elearning Recognition</code>: By default, Odoo only records courses that employees have completed. This module allows to record both studying and completed courses.
 
 <div align="left">
-    <div align="center"><code>Refuse applicant</code></div>
+    <div align="center"><code>Studying and completed courses on the employee resume</code></div>
     <a href="https://github.com/BacHaSoftware/hr_skill_elearning">
-        <img src="/bhs_hr_skill_elearning/static/description/imgs/screen/skill.png" alt="Setting">
+        <img src="/bhs_hr_skill_elearning/static/description/imgs/screen/crop_2.png" alt="Setting">
     </a>
 </div>
 
